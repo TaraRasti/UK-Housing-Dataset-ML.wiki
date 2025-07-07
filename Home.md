@@ -62,3 +62,30 @@ EDA steps include:
 - ✅ Applied **log transformation** for skewed data  
 - ✅ Encoded **categorical features** effectively  
 - ✅ Tuned hyperparameters and used **ensemble models**  
+
+## 🗂 Project Structure
+
+| Folder/File | Description |
+|-------------|-------------|
+| `eda/`      | Jupyter notebooks for data cleaning and analysis |
+| `models/`   | ML model training and evaluation scripts         |
+| `data/`     | Placeholder folder for local datasets            |
+| `README.md` | Project overview and setup instructions          |
+
+---
+
+## 🚧 Roadmap
+
+- [x] Complete EDA on full dataset  
+- [x] Train baseline ML models  
+- [x] Tune models and improve performance  
+- [ ] Add SHAP-based model explainability  
+- [ ] Build a Streamlit or Dash web app for prediction  
+
+---
+
+## 🙋‍♀️ Author
+
+**Tara Rasti**  
+*Data Scientist & ML Enthusiast*
+
