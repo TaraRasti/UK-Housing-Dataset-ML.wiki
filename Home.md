@@ -58,7 +58,7 @@ EDA steps include:
 
 ## 📈 Key Improvements
 
-- ✅ Improved model accuracy from **15% to 90%**  
+- ✅ Improved model accuracy from **15% to 94%**  
 - ✅ Applied **log transformation** for skewed data  
 - ✅ Encoded **categorical features** effectively  
 - ✅ Tuned hyperparameters and used **ensemble models**  
